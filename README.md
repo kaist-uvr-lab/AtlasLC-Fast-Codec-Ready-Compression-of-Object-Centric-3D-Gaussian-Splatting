@@ -1,0 +1,1 @@
+# AtlasLC-Fast-Codec-Ready-Compression-of-Object-Centric-3D-Gaussian-Splatting
